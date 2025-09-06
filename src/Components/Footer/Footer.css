@@ -1,0 +1,112 @@
+.footer {
+  background: #f9f9f9;
+  color: #333;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+  border-top: 2px solid #eee;
+  font-family: "Arial", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about h2 {
+  font-size: 22px;
+  color: #0CE6DF; /* Gül rənginə uyğun */
+}
+
+.footer-about p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 250px;
+}
+
+/* 🌸 Sosial ikonlar */
+.footer-socials {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: #0CE6DF;
+  font-size: 18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #0CE6DF;
+  color: #fff;
+  transform: scale(1.1) rotate(5deg);
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links h3{
+    padding-top: 20px;
+    color: #0CE6DF;
+}
+.footer-contact h3{
+    padding-top: 20px;
+    color: #0CE6DF;
+}
+.footer-links ul li{
+    padding-top: 15px;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #0CE6DF; /* hover effekti */
+  padding-left: 5px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 14px;
+  
+}
+.footer-contact h3{
+    padding-left: 220px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #777;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}

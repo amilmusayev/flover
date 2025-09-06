@@ -1,0 +1,237 @@
+/* Global reset */
+ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  padding-left: 170px;
+  padding-right: 170px;
+  padding-top: 35px;
+  padding-bottom: 30px;
+}
+.gray{
+  color:black; /* normal */
+  font-size: 30px;
+  transition: color 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+.gray:hover{
+  color: #00CFCF; /* vurğu */
+  transform: scale(1.2);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Burger ikon mobil üçün gizli */
+.burger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #666;
+}
+
+/* Üst menyu linkləri */
+.site-header1 {
+  display: flex;
+  gap: 10px;
+}
+
+.site-header1 a {
+  font-size: 20px;
+  color: #666;
+  text-decoration: none;
+}
+
+.site-header1 a:hover {
+  color: #0CE6DF;
+}
+
+/* Logo */
+.logo {
+  width: 135px;
+  height: auto;
+  display: block;
+}
+
+/* Header left */
+.header-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 300px;
+}
+
+/* Cart və user icon */
+.site-header3 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 30px;
+  color: #666;
+}
+
+.site-header3 i:hover,
+.site-header3 button:hover {
+  color: #0CE6DF;
+}
+
+/* Alt menyu */
+.site-header4 {
+  background-color: #0CE6DF;
+  padding: 20px;
+}
+
+.site-header5 {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.site-header5 li {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Dropdown menyu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 0;
+  z-index: 10;
+}
+
+.dropdown-content li a {
+  display: block;
+  padding: 10px;
+  color: gray;
+  text-decoration: none;
+}
+
+.dropdown-content li a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Endirim link */
+.endirim {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Cart say göstəricisi */
+.cart-link span {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #0CE6DF;
+  color: white;
+  border-radius: 50%;
+  min-width: 18px;
+  height: 18px;
+  line-height: 18px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+
+
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal content */
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px; /* modal ölçüsü */
+  box-sizing: border-box;
+  text-align: center;
+}
+.modal-content h2{
+  padding-left: 15px;
+}
+
+/* Inputlar */
+.modal-content input {
+  width: 100%;           /* input modalın içinə uyğun olsun */
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box; /* overflow olmasın */
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #341f97;
+}
+
+/* Switch link */
+.switch-link {
+  color: #6c5ce7;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+.buket-yarat-link {
+  color: white;       /* Ağ rəng */
+  text-decoration: none; /* Alt xətt olmasın */
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

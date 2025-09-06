@@ -1,0 +1,167 @@
+/* ===== Container & Intro ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.intro {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.intro h1 {
+  font-size: 36px;
+  color: #333;
+  font-style: italic;
+}
+
+.intro p {
+  font-size: 18px;
+  color: #666;
+  margin: 10px 0;
+}
+
+.intro h4 {
+  color: #888;
+  margin-top: 5px;
+}
+
+/* ===== Services ===== */
+.services h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.services p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* ===== Event & Decor ===== */
+.event-decor {
+  display: flex;
+  gap: 50px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.event-types, .decor-types {
+  flex: 1;
+}
+
+.event-types h3, .decor-types h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.event-types ul, .decor-types ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.event-types ul li, .decor-types ul li {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #555;
+  position: relative;
+  padding-left: 25px;
+}
+
+.event-types ul li::before, .decor-types ul li::before {
+  content: "🌸";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* ===== Events Gallery / Cards ===== */
+.events-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.events-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.events-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.events-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ===== Overlay Effect ===== */
+.events-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.events-card:hover::after {
+  opacity: 1;
+}
+
+/* ===== Card Text Overlay ===== */
+.events-card h4 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  margin: 0;
+  color: white;
+  font-size: 18px;
+  z-index: 10;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* ===== Hover Effects for Card ===== */
+.events-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* ===== Page Links ===== */
+.page-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.link-btn {
+  font-size: 18px;
+  color: #0CE6DF;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: 2px solid #0CE6DF;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.link-btn:hover {
+  background-color: #0CE6DF;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
